@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>哇哈哈 · 个人主页</title>
+  <meta name="description" content="你好，我是哇哈哈。南京大学在读，半吊子程序员，全职观察者。这里收拢我写过的代码、做过的书，以及想明白和没想明白的事。" />
+  <meta name="theme-color" content="#FCFBF8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="哇哈哈 · 回到顶部">
+        <span class="brand-seal" aria-hidden="true">哇</span>
+        <span class="brand-text">
+          <span class="brand-name">WAHAHA.</span>
+          <span class="brand-sub">个人主页</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <a href="#about" data-nav="about">关于</a>
+        <a href="#works" data-nav="works">作品</a>
+        <a href="#writing" data-nav="writing">文字</a>
+        <a href="#contact" data-nav="contact">联系</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="small-line" aria-hidden="true"></span>A PERSONAL HOMEPAGE · SINCE 2026</p>
+        <h1 id="hero-title" class="reveal" style="--delay: 80ms">在流动的繁琐中，<br /><em>捕捉静默的锚点。</em></h1>
+        <p class="hero-desc reveal" style="--delay: 160ms">
+          你好，我是哇哈哈，南京大学在读。这里收拢我写过的代码、做过的书，以及想明白和没想明白的事。
+          <span class="hero-desc-line">在步履匆匆的世界，留一小块地方，慢慢写，慢慢想。</span>
+        </p>
+        <div class="hero-actions reveal" style="--delay: 240ms">
+          <a class="btn btn-primary" href="#works">看看我在做什么 <span aria-hidden="true">↗</span></a>
+          <a class="link-quiet" href="#contact">给我写封信 <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-note reveal" style="--delay: 320ms"><span aria-hidden="true">✳</span> 保持好奇，保持笨拙</p>
+      </div>
+
+      <figure class="hero-figure reveal" style="--delay: 200ms">
+        <div class="hero-frame">
+          <img src="assets/hero-bg.webp" alt="南京大学鼓楼校园里，樱花夹道的春日小径" width="1920" height="810" fetchpriority="high" />
+          <span class="photo-label">鼓楼 · 春日的切片 / FRAGMENTS</span>
+        </div>
+        <figcaption>
+          <span>把日常，写成值得回望的篇章。</span>
+          <span class="fig-number" aria-hidden="true">01 — ∞</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="rule-strip shell" aria-hidden="true">
+      <span>文字有迹 · 思考无界</span>
+      <span>NANJING · SUZHOU · CHINA</span>
+    </div>
+
+    <!-- About -->
+    <section class="section shell" id="about" aria-labelledby="about-title">
+      <header class="section-head reveal">
+        <p class="section-no">01 — ABOUT</p>
+        <h2 id="about-title">你好，我是哇哈哈。</h2>
+        <p class="section-sub">关于这里，以及写这些东西的人</p>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-main reveal">
+          <div class="about-lead">
+            <div class="seal-avatar" aria-hidden="true">哇</div>
+            <p class="about-tagline">南大在读，半吊子程序员，全职观察者。</p>
+          </div>
+          <p>
+            喜欢在鼓楼的雨夜写代码，在苏州的夕阳里想一些没用的问题。偶尔去一些地方走走，用镜头和文字记录那些转瞬即逝的瞬间。
+          </p>
+          <p>
+            相信“氛围编码”也能做出真诚的东西，于是借着 AI 的手，从零搭了自己的博客，也顺手做了几个小工具。除了屏幕，我也在试着把脑子里那些奇奇怪怪的故事画下来——比如一本叫《我爸爸是开明兽》的山海经图画书。
+          </p>
+          <p>
+            这个主页是我在速度极快的时代里，留给自己的一个“慢速接口”。没有算法推荐，没有信息流，只有文字和作品本身。
+          </p>
+          <div class="tag-row" aria-label="关键词">
+            <span class="tag">写代码</span>
+            <span class="tag">做书</span>
+            <span class="tag">看云</span>
+            <span class="tag">胡思乱想</span>
+          </div>
+        </div>
+
+        <aside class="now-card reveal" style="--delay: 120ms" aria-label="此刻的状态">
+          <p class="eyebrow">RIGHT NOW</p>
+          <h3>此刻的状态</h3>
+          <dl class="now-list">
+            <div>
+              <dt>在读</dt>
+              <dd>南京大学 · 智能科学与技术</dd>
+            </div>
+            <div>
+              <dt>在写</dt>
+              <dd>WAHAHA. 博客，以及一些不着急的文字</dd>
+            </div>
+            <div>
+              <dt>在做</dt>
+              <dd>bili-review 讲义工具、山海经图画书、AI 视频实验</dd>
+            </div>
+            <div>
+              <dt>在学</dt>
+              <dd>强化学习，以及怎么和 AI 好好相处</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section shell" id="works" aria-labelledby="works-title">
+      <header class="section-head reveal">
+        <p class="section-no">02 — WORKS</p>
+        <h2 id="works-title">做过的一些事</h2>
+        <p class="section-sub">有的还在路上，有的只是图个开心</p>
+      </header>
+
+      <div class="works-grid">
+        <article class="work-card reveal">
+          <div class="work-top">
+            <span class="work-no">01</span>
+            <span class="work-status"><i aria-hidden="true"></i>持续更新</span>
+          </div>
+          <p class="work-kind">写作 · 个人博客</p>
+          <h3>WAHAHA. 个人博客</h3>
+          <p class="work-desc">一个用 Astro 搭起来的静态博客，记录技术、生活与胡思乱想。没有算法推荐，没有信息流，只有文字本身。</p>
+          <div class="work-tags">
+            <span>Astro</span><span>Tailwind CSS</span><span>写作</span>
+          </div>
+          <a class="work-link" href="https://wahaha.blog" target="_blank" rel="noopener">去博客看看 <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="work-card reveal" style="--delay: 80ms">
+          <div class="work-top">
+            <span class="work-no">02</span>
+            <span class="work-status status-wip"><i aria-hidden="true"></i>创作中</span>
+          </div>
+          <p class="work-kind">创作 · 图画书 · 30 页</p>
+          <h3>《我爸爸是开明兽》</h3>
+          <p class="work-desc">一个从山海经里长出来的亲子故事。三十页，慢慢画，慢慢改，想让它既可信，又克制。</p>
+          <div class="work-tags">
+            <span>图画书</span><span>山海经</span><span>故事</span>
+          </div>
+          <span class="work-link is-muted">敬请期待</span>
+        </article>
+
+        <article class="work-card reveal" style="--delay: 160ms">
+          <div class="work-top">
+            <span class="work-no">03</span>
+            <span class="work-status"><i aria-hidden="true"></i>自用中</span>
+          </div>
+          <p class="work-kind">工具 · 浏览器扩展</p>
+          <h3>bili-review · 课程图文讲义</h3>
+          <p class="work-desc">把 B 站上的课程讲座整理成可回看的图文讲义，配着强化学习课程做课后复盘用。结构清晰，重点不丢。</p>
+          <div class="work-tags">
+            <span>浏览器扩展</span><span>AI</span><span>学习工具</span>
+          </div>
+          <span class="work-link is-muted">自用小工具</span>
+        </article>
+
+        <article class="work-card reveal" style="--delay: 240ms">
+          <div class="work-top">
+            <span class="work-no">04</span>
+            <span class="work-status status-wip"><i aria-hidden="true"></i>持续折腾</span>
+          </div>
+          <p class="work-kind">实验 · 实验室</p>
+          <h3>一些不务正业的小玩意</h3>
+          <p class="work-desc">AI 视频的镜头配方、Q-learning 课堂笔记、还有一堆想到了就动手的小实验。做成了算惊喜，没做成也算数。</p>
+          <div class="work-tags">
+            <span>AI 视频</span><span>强化学习</span><span>Vibe Coding</span>
+          </div>
+          <span class="work-link is-muted">持续折腾</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Writing -->
+    <section class="section shell" id="writing" aria-labelledby="writing-title">
+      <header class="section-head reveal">
+        <p class="section-no">03 — WRITING</p>
+        <h2 id="writing-title">最近写下的文字</h2>
+        <p class="section-sub">不着急，但每一篇都经过一次完整的冷处理</p>
+      </header>
+
+      <div class="writing-list">
+        <a class="writing-item reveal" href="https://wahaha.blog" target="_blank" rel="noopener">
+          <div class="writing-meta">
+            <time datetime="2026-07-11">2026.07.11</time>
+            <span class="writing-cat">生活感悟</span>
+          </div>
+          <div class="writing-body">
+            <h3>大一总结——何妨吟啸且徐行</h3>
+            <p>离开鼓楼，来到苏州，大一生活正式结束。这一年里有太多的遗憾与收获，值得记录下来，留下回忆。</p>
+          </div>
+          <span class="writing-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="writing-item reveal" style="--delay: 80ms" href="https://wahaha.blog" target="_blank" rel="noopener">
+          <div class="writing-meta">
+            <time datetime="2026-05-10">2026.05.10</time>
+            <span class="writing-cat">技术生活</span>
+          </div>
+          <div class="writing-body">
+            <h3>hello my blog</h3>
+            <p>这是这个博客从零到一的诞生过程——一个“半吊子程序员”借着 AI 的手，第一次把想法放上网。</p>
+          </div>
+          <span class="writing-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <a class="more-link reveal" href="https://wahaha.blog" target="_blank" rel="noopener">
+        <span>还有一些故事，留在时间里。</span>
+        <span class="more-link-cta">去博客读更多 <span aria-hidden="true">→</span></span>
+      </a>
+    </section>
+
+    <!-- Contact -->
+    <section class="section shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card reveal">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <p class="eyebrow eyebrow-light">SAY HELLO</p>
+        <h2 id="contact-title">写封信，<br />或者只是路过<br class="br-mobile" />打个招呼。</h2>
+        <p class="contact-desc">如果你读到了某段文字、试了某个小工具，或者只是想说声你好，欢迎写信给我。正式的、长篇的交流尤其欢迎。</p>
+        <div class="contact-actions">
+          <a class="contact-mail" href="mailto:3179993221@qq.com">3179993221@qq.com</a>
+          <button class="copy-btn" id="copy-email" type="button" data-email="3179993221@qq.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="9" y="9" width="11" height="11" rx="2" />
+              <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+            </svg>
+            <span class="copy-label">复制邮箱</span>
+          </button>
+        </div>
+        <blockquote class="contact-quote">“诚朴雄伟，励学敦行。”<cite>—— 南京大学校训，也是这里的精神底色</cite></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <span class="brand-seal small" aria-hidden="true">哇</span>
+        <div>
+          <p class="footer-name">WAHAHA.</p>
+          <p class="footer-sub">在南京与苏州之间，慢慢写，慢慢想。</p>
+        </div>
+      </div>
+      <p class="footer-meta">© <span id="year">2026</span> 哇哈哈 · 用好奇心手工搭建</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
